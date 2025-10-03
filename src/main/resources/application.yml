@@ -1,0 +1,24 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: lealtad-reglas
+
+springdoc:
+  api-docs.path: /v3/api-docs
+  swagger-ui.path: /swagger-ui.html
+
+clients:
+  perfil:
+    base-url: http://localhost:8080
+  promociones:
+    base-url: http://localhost:8090
+    mock-enabled: true
+
+reglas:
+  factor-nivel:
+    PLATA: 1.0
+    ORO: 1.25
+    DIAMANTE: 1.5
+  puntos-por-moneda: 1.0
